@@ -1,6 +1,7 @@
 ---
 title: "High-resolution optical spectroscopy reveals the distinctive volatile composition of the interstellar comet 3I/ATLAS"
 collection: publications
+category: manuscripts
 permalink: /publication/2026-11-01-High-resolution-optical-spectroscopy-reveals-the-distinctive-volatile-composition-of-the-interstellar-comet-3IATLAS
 date: 2026-11-01
 venue: 'aap'

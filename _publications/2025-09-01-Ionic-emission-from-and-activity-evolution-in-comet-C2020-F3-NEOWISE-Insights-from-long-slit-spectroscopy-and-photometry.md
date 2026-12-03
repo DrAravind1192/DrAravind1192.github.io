@@ -1,6 +1,7 @@
 ---
 title: "Ionic emission from and activity evolution in comet C/2020 F3 (NEOWISE): Insights from long-slit spectroscopy and photometry"
 collection: publications
+category: manuscripts
 permalink: /publication/2025-09-01-Ionic-emission-from-and-activity-evolution-in-comet-C2020-F3-NEOWISE-Insights-from-long-slit-spectroscopy-and-photometry
 date: 2025-09-01
 venue: 'aap'

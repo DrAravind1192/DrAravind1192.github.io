@@ -1,6 +1,7 @@
 ---
 title: "Optical observations and dust modelling of comet 156P/Russell-LINEAR"
 collection: publications
+category: manuscripts
 permalink: /publication/2022-09-01-Optical-observations-and-dust-modelling-of-comet-156PRussell-LINEAR
 date: 2022-09-01
 venue: 'icarus'

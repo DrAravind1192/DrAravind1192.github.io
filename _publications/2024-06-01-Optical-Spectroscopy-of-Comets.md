@@ -1,6 +1,7 @@
 ---
 title: "Optical Spectroscopy of Comets"
 collection: publications
+category: conferences
 permalink: /publication/2024-06-01-Optical-Spectroscopy-of-Comets
 date: 2024-06-01
 venue: 'In the proceedings of Bulletin de la Societe Royale des Sciences de Liege'

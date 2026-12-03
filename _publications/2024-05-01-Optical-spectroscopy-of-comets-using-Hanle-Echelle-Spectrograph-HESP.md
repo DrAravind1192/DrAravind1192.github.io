@@ -1,6 +1,7 @@
 ---
 title: "Optical spectroscopy of comets using Hanle Echelle Spectrograph (HESP)"
 collection: publications
+category: manuscripts
 permalink: /publication/2024-05-01-Optical-spectroscopy-of-comets-using-Hanle-Echelle-Spectrograph-HESP
 date: 2024-05-01
 venue: 'mnras'
