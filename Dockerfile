@@ -1,12 +1,20 @@
 # Base image: Ruby with necessary dependencies for Jekyll
 FROM ruby:3.2
 
-# Install dependencies
+# Install system dependencies, including Python
 RUN apt-get update && apt-get install -y \
     build-essential \
     nodejs \
+    python3 \
+    python3-venv \
     && rm -rf /var/lib/apt/lists/*
 
+# Create Python virtual environment and install Pybtex
+RUN python3 -m venv /opt/venv && \
+    /opt/venv/bin/pip install --no-cache-dir pybtex
+
+# Make Python and pip available to all users
+ENV PATH="/opt/venv/bin:${PATH}"
 
 # Create a non-root user with UID 1000
 RUN groupadd -g 1000 vscode && \
@@ -21,10 +29,8 @@ RUN chown -R vscode:vscode /usr/src/app
 # Switch to the non-root user
 USER vscode
 
-# Copy Gemfile into the container (necessary for `bundle install`)
+# Copy Gemfile into the container
 COPY Gemfile ./
-
-
 
 # Install bundler and dependencies
 RUN gem install connection_pool:2.5.0
