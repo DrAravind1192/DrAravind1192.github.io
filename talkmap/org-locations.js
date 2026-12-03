@@ -45,11 +45,6 @@ var addressPoints = [
     79.4231711
   ],
   [
-    "Unlocking the Mysteries of Comets: The Significance of Long-Term Monitoring through Spectroscopy and Photometry in Indian-Belgian Collaboration<br />BINA/BIPASS Meeting; Brussels, Belgium",
-    50.8467372,
-    4.352493
-  ],
-  [
     "Polarimetric observation of cometary bodies<br />7th SCOP Conference, Physical Research Laboratory; Ahmedabad, India",
     23.0215374,
     72.5800568
