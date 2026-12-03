@@ -10,3 +10,4 @@ location: "Helsinki, Finland"
 <img src="/images/talks/Helsinki_talk.jpeg"
      alt="Presenting at the EPSC-DPS conference 2025"
      style="width: 50%; max-width: 500px; height: auto;">
+*Present at the EPSC-DPS conference 2025*
