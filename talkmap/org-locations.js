@@ -16,8 +16,8 @@ var addressPoints = [
   ],
   [
     "Optical High-resolution Spectroscopic Monitoring of the Interstellar Comet 3I/ATLAS Across Perihelion with the VLT<br />15th Asteroids Comets Meteors Meeting; Poznan, Poland",
-    52.4082663,
-    16.9335199
+    52.4006632,
+    16.9197326
   ],
   [
     "Unveiling Cometary Composition: Importance of Spectroscopic Follow-up in the Era of Large Discovery Surveys<br />32nd IAU General Assembly; Cape Town, South Africa",
