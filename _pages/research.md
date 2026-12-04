@@ -25,12 +25,36 @@ Low-resolution spectroscopy provides an overview of the emission features presen
 
 By analysing the strengths of emission bands, we can investigate the relative abundances of different species and obtain insights into the chemical composition of cometary material. These observations are especially valuable for studying the overall spectral characteristics of comets and identifying interesting emission features for more detailed investigation.
 
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/46P_new_thuiller.pdf"
+       alt="Low-resolution spectrum"
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Low-resolution spectrum of comet 46P/Wirtanen [Credits: Aravind K. et al 2025].
+  </figcaption>
+
+</figure>
+
 High-resolution spectroscopy
 ----
 
 High-resolution spectroscopy allows individual emission lines to be studied in much greater detail. By resolving the spectral structure of molecular and atomic emissions, we can investigate line profiles, identify individual transitions and examine the physical conditions within the cometary coma.
 
 These observations can provide information about the excitation mechanisms and production of different species. They are also useful for studying subtle spectral features, including ionic emissions, and understanding the physical processes responsible for their formation.
+
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/3Ivs17K2.pdf"
+       alt="High-resolution spectrum"
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    High-resolution spectrum of comet 3I/ATLAS and C/2017 K2 [Credits: Aravind K. et al 2026].
+  </figcaption>
+
+</figure>
 
 Photometry and activity measurements
 ----
@@ -74,6 +98,18 @@ My work on this object involved optical observations to investigate its cometary
 The discovery of 3I/ATLAS offered another remarkable opportunity to investigate material from beyond our Solar System. Its passage through the inner Solar System provided an opportunity to monitor its activity and study the evolution of its gaseous environment.
 
 My research on 3I/ATLAS includes the investigation of its optical emissions, particularly the behaviour of atomic and ionic species. By following the spectral properties of the comet along its trajectory, this work contributes to understanding the chemical composition and physical processes occurring in an interstellar cometary coma.
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/Comparison_ratios.pdf"
+       alt="High-resolution spectrum"
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Distinctive composition of the Interstellar comet 3I/ATLAS when compared with Solar System comets. [Credits: Aravind K. et al 2026].
+  </figcaption>
+
+</figure>
+
 
 C/2020 F3 (NEOWISE): Investigating cometary ionic emissions
 ----
