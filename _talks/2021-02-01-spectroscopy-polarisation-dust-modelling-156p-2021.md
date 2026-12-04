@@ -5,5 +5,5 @@ type: "Poster"
 permalink: /talks/2021-02-01-spectroscopy-polarisation-dust-modelling-156p-2021
 venue: "Indian Planetary Science Conference"
 date: 2021-02-01
-location: "India"
+location: "Ahmedabad, India"
 ---
