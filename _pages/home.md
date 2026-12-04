@@ -8,12 +8,15 @@ Exploring the science of comets and interstellar visitors
 ----
 From the icy remnants of our Solar System to visitors arriving from distant stars, comets offer a remarkable opportunity to investigate the origins and evolution of planetary systems.
 
-<figure>
-  <img src="/images/Neowise.jpg"
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/4Neowise.jpg"
        alt="Comet Neowise"
-       style="width:100%; max-width:450px; height:auto;">
-  <figcaption>Image of the Great comet of 2020, C/2020 F3 (NEOWISE) taken by Mr. Dorje Angchuk from IAO, Hanle.</figcaption>
-</figure>
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Image of the Great comet of 2020, C/2020 F3 (NEOWISE) from IAO, Hanle. [Credits: Mr. Dorje Angchuk]
+  </figcaption>
 
 I am an observational astronomer and physicist currently working as a postdoctoral researcher at the **STAR Institute, University of Liège, Belgium**. My research uses optical spectroscopy and photometry to investigate the composition, activity and evolution of comets. I am particularly interested in understanding the physical and chemical processes taking place in cometary atmospheres and what they reveal about the environments in which these objects formed.
 
