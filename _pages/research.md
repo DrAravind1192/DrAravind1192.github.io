@@ -76,6 +76,7 @@ My observational experience includes instruments and facilities such as LISA/EMP
 
 Research highlights
 ----
+
 Cometary composition and activity: My doctoral research
 ----
 
