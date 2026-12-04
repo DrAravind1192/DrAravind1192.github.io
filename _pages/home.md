@@ -10,7 +10,7 @@ From the icy remnants of our Solar System to visitors arriving from distant star
 
 <figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
 
-  <img src="/images/4Neowise.jpg"
+  <img src="/images/Neowise.jpg"
        alt="Comet Neowise"
        style="display: block; width: 100%; height: auto; margin: 0 auto;">
 
