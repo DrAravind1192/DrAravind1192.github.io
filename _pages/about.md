@@ -24,10 +24,10 @@ My approach combines observations from ground-based telescopes with detailed ana
 <figure>
   <img src="/images/skills.jpg"
        alt="Playing the mridangam"
-       style="width:50%; max-width:450px; height:auto;">
+       style="width:45%; max-width:450px; height:auto;">
   <img src="/images/profile.png"
        alt="Playing the mridangam"
-       style="width:50%; max-width:450px; height:auto;">
+       style="width:45%; max-width:450px; height:auto;">
   <figcaption>Being an Astronomer.</figcaption>
 </figure>
 
