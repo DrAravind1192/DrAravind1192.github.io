@@ -27,7 +27,7 @@ By analysing the strengths of emission bands, we can investigate the relative ab
 
 <figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
 
-  <img src="/images/46P_new_thuiller.pdf"
+  <img src="/images/46P_spectrum-1.jpg"
        alt="Low-resolution spectrum"
        style="display: block; width: 100%; height: auto; margin: 0 auto;">
 
@@ -46,7 +46,7 @@ These observations can provide information about the excitation mechanisms and p
 
 <figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
 
-  <img src="/images/3Ivs17K2.pdf"
+  <img src="/images/3Ivs17K2-1.jpg"
        alt="High-resolution spectrum"
        style="display: block; width: 100%; height: auto; margin: 0 auto;">
 
@@ -100,7 +100,7 @@ The discovery of 3I/ATLAS offered another remarkable opportunity to investigate 
 My research on 3I/ATLAS includes the investigation of its optical emissions, particularly the behaviour of atomic and ionic species. By following the spectral properties of the comet along its trajectory, this work contributes to understanding the chemical composition and physical processes occurring in an interstellar cometary coma.
 <figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
 
-  <img src="/images/Comparison_ratios.pdf"
+  <img src="/images/Comparison_ratios.jpg"
        alt="High-resolution spectrum"
        style="display: block; width: 100%; height: auto; margin: 0 auto;">
 
