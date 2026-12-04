@@ -25,10 +25,10 @@ My approach combines observations from ground-based telescopes with detailed ana
   <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
     <img src="/images/skills.jpg"
          alt="Playing the mridangam"
-         style="width: 52%; max-width: 450px; height: auto; margin: 0;">
+         style="width: 53%; max-width: 450px; height: auto; margin: 0;">
     <img src="/images/profile.png"
          alt="Being an astronomer"
-         style="width: 43%; max-width: 450px; height: auto; margin: 0;">
+         style="width: 42%; max-width: 450px; height: auto; margin: 0;">
   </div>
   <figcaption style="text-align: center; margin-top: 10px;">
     Being an Astronomer.
