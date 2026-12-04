@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "Get to know me, my work and my interests"
 layout: archive
 permalink: /about/
 author_profile: true
@@ -21,6 +21,13 @@ Over the years, I have worked on several comets, including the interstellar visi
 
 My approach combines observations from ground-based telescopes with detailed analysis and modelling to extract the physical information encoded in cometary spectra and images. I am particularly interested in how continued monitoring of comets, across different stages of their solar encounters, can reveal changes in their activity and composition.
 
+<figure>
+  <img src="/images/skills.jpg"
+       alt="Cskills"
+       style="width:100%; max-width:450px; height:auto;">
+  <figcaption>Being an astronomer.</figcaption>
+</figure>
+
 Academic background
 ----
 
@@ -31,5 +38,16 @@ I subsequently pursued my doctoral research at the Indian Institute of Technolog
 Beyond astronomy
 ----
 
-Outside research, I enjoy staying active through sports, particularly football, badminton, volleyball and table tennis. I also have a long-standing interest in music and am trained in playing the mridangam, the traditional Indian percussion instrument. Yoga is another interest that helps me maintain a balance between the demands of research and everyday life.
+Beyond my research, I have a keen interest in sports, which bring excitement, challenge and a sense of achievement to my life. Whether it is the thrill of scoring a football goal, the quick reflexes required in badminton, the teamwork of a volleyball match or the precision of table tennis, I enjoy the energy and camaraderie that sports offer. They also teach valuable lessons in teamwork, discipline, perseverance and resilience.
+
+I am also passionate about astrophotography, which allows me to explore the night sky from a creative perspective and capture the beauty of celestial objects. It offers a rewarding connection between my scientific interests and visual creativity, turning observations of the cosmos into lasting images.
+
+Beyond these pursuits, I am trained in playing the mridangam, a traditional Indian percussion instrument, and practise yoga, which helps me maintain a sense of balance and well-being. Together, these interests reflect the different ways I enjoy exploring creativity, discipline and the world around me.
+
+<figure>
+  <img src="/images/interersts.jpg"
+       alt="interest"
+       style="width:100%; max-width:450px; height:auto;">
+  <figcaption>Finding peace in different sports, arts and astrophotography.</figcaption>
+</figure>
 
