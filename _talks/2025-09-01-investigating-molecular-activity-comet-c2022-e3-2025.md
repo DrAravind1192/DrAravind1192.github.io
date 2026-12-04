@@ -7,7 +7,12 @@ venue: "Europlanet Science Congress"
 date: 2025-09-01
 location: "Helsinki, Finland"
 ---
-<img src="/images/talks/Helsinki_talk.jpeg"
-     alt="Presenting at the EPSC-DPS conference 2025"
-     style="width: 50%; max-width: 500px; height: auto;">
-*Presenting at the EPSC-DPS conference 2025*
+<figure style="width: 60%; max-width: 600px; margin: 0;">
+  <img src="/images/talks/Helsinki_talk.jpeg"
+       alt="Presenting at the EPSC-DPS conference 2025"
+       style="width: 100%; height: auto;">
+
+  <figcaption>
+    Presenting at the EPSC-DPS conference 2025.
+  </figcaption>
+</figure>
