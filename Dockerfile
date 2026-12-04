@@ -11,7 +11,11 @@ RUN apt-get update && apt-get install -y \
 
 # Create Python virtual environment and install Pybtex
 RUN python3 -m venv /opt/venv && \
-    /opt/venv/bin/pip install --no-cache-dir pybtex
+    /opt/venv/bin/pip install --no-cache-dir \
+    pybtex \
+    python-frontmatter \
+    geopy \
+    getorg
 
 # Make Python and pip available to all users
 ENV PATH="/opt/venv/bin:${PATH}"
