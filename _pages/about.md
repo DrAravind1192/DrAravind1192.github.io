@@ -24,7 +24,7 @@ My approach combines observations from ground-based telescopes with detailed ana
 <figure>
   <img src="/images/skills.jpg"
        alt="Cskills"
-       style="width:100%; max-width:450px; height:auto;">
+       style="width:100%; max-width:600px; height:auto;">
   <figcaption>Being an astronomer.</figcaption>
 </figure>
 
@@ -45,9 +45,9 @@ I am also passionate about astrophotography, which allows me to explore the nigh
 Beyond these pursuits, I am trained in playing the mridangam, a traditional Indian percussion instrument, and practise yoga, which helps me maintain a sense of balance and well-being. Together, these interests reflect the different ways I enjoy exploring creativity, discipline and the world around me.
 
 <figure>
-  <img src="/images/interersts.jpg"
+  <img src="/images/interests.jpg"
        alt="interest"
-       style="width:100%; max-width:450px; height:auto;">
+       style="width:100%; max-width:600px; height:auto;">
   <figcaption>Finding peace in different sports, arts and astrophotography.</figcaption>
 </figure>
 
