@@ -21,11 +21,13 @@ Over the years, I have worked on several comets, including the interstellar visi
 
 My approach combines observations from ground-based telescopes with detailed analysis and modelling to extract the physical information encoded in cometary spectra and images. I am particularly interested in how continued monitoring of comets, across different stages of their solar encounters, can reveal changes in their activity and composition.
 
-<figure>
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
   <img src="/images/skills.jpg"
-       alt="Cskills"
-       style="width:100%; max-width:600px; height:auto;">
-  <figcaption>Being an astronomer.</figcaption>
+       alt="skills"
+       style="display: block; width:100%; height:auto;">
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Being an astronomer.
+  </figcaption>
 </figure>
 
 Academic background
@@ -44,10 +46,12 @@ I am also passionate about astrophotography, which allows me to explore the nigh
 
 Beyond these pursuits, I am trained in playing the mridangam, a traditional Indian percussion instrument, and practise yoga, which helps me maintain a sense of balance and well-being. Together, these interests reflect the different ways I enjoy exploring creativity, discipline and the world around me.
 
-<figure>
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
   <img src="/images/interests.jpg"
        alt="interest"
-       style="width:100%; max-width:600px; height:auto;">
-  <figcaption>Finding peace in different sports, arts and astrophotography.</figcaption>
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Finding peace in different sports, arts and astrophotography.
+  </figcaption>
 </figure>
 
