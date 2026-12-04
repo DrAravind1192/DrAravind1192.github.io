@@ -21,14 +21,18 @@ Over the years, I have worked on several comets, including the interstellar visi
 
 My approach combines observations from ground-based telescopes with detailed analysis and modelling to extract the physical information encoded in cometary spectra and images. I am particularly interested in how continued monitoring of comets, across different stages of their solar encounters, can reveal changes in their activity and composition.
 
-<figure>
-  <img src="/images/skills.jpg"
-       alt="Playing the mridangam"
-       style="width:45%; max-width:450px; height:auto;">
-  <img src="/images/profile.png"
-       alt="Playing the mridangam"
-       style="width:45%; max-width:450px; height:auto;">
-  <figcaption>Being an Astronomer.</figcaption>
+<figure style="margin: 25px auto; text-align: center;">
+  <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+    <img src="/images/skills.jpg"
+         alt="Playing the mridangam"
+         style="width: 45%; max-width: 450px; height: auto; margin: 0;">
+    <img src="/images/profile.png"
+         alt="Being an astronomer"
+         style="width: 45%; max-width: 450px; height: auto; margin: 0;">
+  </div>
+  <figcaption style="text-align: center; margin-top: 10px;">
+    Being an Astronomer.
+  </figcaption>
 </figure>
 
 
