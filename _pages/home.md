@@ -17,6 +17,7 @@ From the icy remnants of our Solar System to visitors arriving from distant star
   <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
     Image of the Great comet of 2020, C/2020 F3 (NEOWISE) from IAO, Hanle. [Credits: Mr. Dorje Angchuk]
   </figcaption>
+</figure>
 
 I am an observational astronomer and physicist currently working as a postdoctoral researcher at the **STAR Institute, University of Liège, Belgium**. My research uses optical spectroscopy and photometry to investigate the composition, activity and evolution of comets. I am particularly interested in understanding the physical and chemical processes taking place in cometary atmospheres and what they reveal about the environments in which these objects formed.
 
