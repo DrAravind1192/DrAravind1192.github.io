@@ -4,10 +4,18 @@ layout: archive
 permalink: /
 author_profile: true
 ---
+Exploring the science of comets and interstellar visitors
+----
+From the icy remnants of our Solar System to visitors arriving from distant stars, comets offer a remarkable opportunity to investigate the origins and evolution of planetary systems.
 
-I am an observational astronomer and physicist currently working as a postdoctoral researcher at the University of Liège, Belgium. My research focuses on understanding the composition, activity and evolution of comets through optical spectroscopy and photometry.
+<figure>
+  <img src="/images/Neowise.jpg"
+       alt="Comet Neowise"
+       style="width:100%; max-width:450px; height:auto;">
+  <figcaption>Image of the Great comet of 2020, C/2020 F3 (NEOWISE) taken by Mr. Dorje Angchuk from IAO, Hanle.</figcaption>
+</figure>
 
-I am particularly interested in the physical and chemical processes taking place in cometary comae, and in what these ancient objects can tell us about the formation and evolution of our Solar System. My research has also involved the fascinating interstellar visitors 2I/Borisov and 3I/ATLAS.
+I am an observational astronomer and physicist currently working as a postdoctoral researcher at the **STAR Institute, University of Liège, Belgium**. My research uses optical spectroscopy and photometry to investigate the composition, activity and evolution of comets. I am particularly interested in understanding the physical and chemical processes taking place in cometary atmospheres and what they reveal about the environments in which these objects formed.
 
 This website brings together my research, publications, conference presentations and academic journey.
 
@@ -21,7 +29,7 @@ Research interests
 
 -**Observational astronomy**: Combining ground-based telescope observations, spectroscopy, photometry and modelling to investigate small bodies in the Solar System.
 
-Explore my professional and personal interests
+Get to know me, my work and my interests
 ----
 - [Scientific and personal interests](/about/)
 - [Research highlights](/research/)
