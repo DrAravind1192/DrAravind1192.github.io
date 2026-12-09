@@ -110,7 +110,8 @@ Coordinates: 32°46′46″ N, 78°57′51″ E.
 
 The telescope normally does not provide non-sidereal tracking which is necessary to perform long exposure observations of minor bodies like comets or asteroids. Hence, we make use of the keystone mode where in a trackfile can be fed to the system to force the telescope to follow the object at all point of time.
 The below website can be accessed to generate trackfile for the comet/asteroid of your interest for the respective date of observation
-*https://hcttrackfile.streamlit.app/*
+
+Use [HCT Trackfile Generator](https://hcttrackfile.streamlit.app/){:target="_blank"} to create the trackfiles for the comets or asteroids of interest for the respective dates of observation and also view the visibility chart to plan the observations better.
 
 Devasthal Optical Telescope - 3.6 m telescope
 ----
