@@ -96,7 +96,7 @@ Located at Gurushikhar, Mount Abu, Rajasthan, India, the Mount Abu Infrared Obse
 
 **2.5 m Telescope:** A modern Ritchey–Chrétien optical telescope with a wavelength coverage of approximately 370–4,000 nm, designed for detailed observations of faint and transient astronomical sources.
 
--**FOC – Faint Object Camera:** An optical CCD imager covering approximately 350–900 nm, with a field of view of about 10′ × 10′. It is used for imaging and photometric studies of faint astronomical objects.
+- **FOC – Faint Object Camera:** An optical CCD imager covering approximately 350–900 nm, with a field of view of about 10′ × 10′. It is used for imaging and photometric studies of faint astronomical objects.
 
 Himalayan Chandra Telescope, Hanle (HCT) - 2 m telescope
 ----
@@ -104,9 +104,9 @@ The Himalayan Chandra Telescope is a 2.01 m optical–infrared telescope located
 
 Coordinates: 32°46′46″ N, 78°57′51″ E.
 
--**HFOSC – Hanle Faint Object Spectrograph and Camera:** An optical imaging and spectroscopic instrument operating over approximately 350–900 nm. It provides imaging with broad- and narrow-band filters, as well as low- and medium-resolution spectroscopy (R ≈ 150–4,500).
+- **HFOSC – Hanle Faint Object Spectrograph and Camera:** An optical imaging and spectroscopic instrument operating over approximately 350–900 nm. It provides imaging with broad- and narrow-band filters, as well as low- and medium-resolution spectroscopy (R ≈ 150–4,500).
 
--**HESP – Hanle Echelle Spectrograph:** A fibre-fed, high-resolution optical spectrograph covering approximately 350–1,000 nm. It provides spectral resolving powers of R ≈ 30,000 and 60,000, enabling detailed studies of emission and absorption features in astronomical spectra.
+- **HESP – Hanle Echelle Spectrograph:** A fibre-fed, high-resolution optical spectrograph covering approximately 350–1,000 nm. It provides spectral resolving powers of R ≈ 30,000 and 60,000, enabling detailed studies of emission and absorption features in astronomical spectra.
 
 The telescope normally does not provide non-sidereal tracking which is necessary to perform long exposure observations of minor bodies like comets or asteroids. Hence, we make use of the keystone mode where in a trackfile can be fed to the system to force the telescope to follow the object at all point of time.
 The below website can be accessed to generate trackfile for the comet/asteroid of your interest for the respective date of observation
@@ -118,9 +118,9 @@ The 3.6 m Devasthal Optical Telescope is operated by the Aryabhatta Research Ins
 
 Coordinates: approximately 29°22′ N, 79°41′ E.
 
--**ADFOSC – ARIES-Devasthal Faint Object Spectrograph and Camera:** An optical imaging and low-resolution spectroscopic instrument covering approximately 350–1,050 nm. It supports broad- and narrow-band imaging, as well as slit spectroscopy, making it suitable for studying faint astronomical sources.
+- **ADFOSC – ARIES-Devasthal Faint Object Spectrograph and Camera:** An optical imaging and low-resolution spectroscopic instrument covering approximately 350–1,050 nm. It supports broad- and narrow-band imaging, as well as slit spectroscopy, making it suitable for studying faint astronomical sources.
 
--**TANSPEC – TIFR-ARIES Near-Infrared Spectrometer:** A near-infrared imaging and spectroscopic instrument covering approximately 0.55–2.54 μm. It provides medium-resolution spectroscopy (R ≈ 2,750 in cross-dispersed mode) and lower-resolution prism spectroscopy, allowing observations of objects across the optical and near-infrared transition.
+- **TANSPEC – TIFR-ARIES Near-Infrared Spectrometer:** A near-infrared imaging and spectroscopic instrument covering approximately 0.55–2.54 μm. It provides medium-resolution spectroscopy (R ≈ 2,750 in cross-dispersed mode) and lower-resolution prism spectroscopy, allowing observations of objects across the optical and near-infrared transition.
 
 TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) - 60 cm twin telescopes
 ----
