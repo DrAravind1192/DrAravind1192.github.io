@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 Why comets?
-----
+======
 Comets have fascinated astronomers for centuries, not only because of their spectacular appearance in the night sky, but also because they preserve some of the most primitive material from the early stages of planetary system formation. Composed primarily of frozen volatiles, dust and rocky material, these small bodies provide a unique opportunity to investigate the physical and chemical conditions that existed when our Solar System was forming.
 
 My interest in comets stems from their ability to connect observations of objects in our immediate cosmic neighbourhood with fundamental questions about planetary origins and evolution. Unlike planets, which have undergone substantial geological and atmospheric evolution, comets can retain traces of the material from which planetary systems formed. As they approach the Sun, their surfaces become increasingly active, releasing gas and dust into the surrounding environment. The resulting coma and tails offer a natural laboratory for studying the composition of cometary material and its interaction with solar radiation and the solar wind.
@@ -28,7 +28,7 @@ An especially fascinating aspect of cometary science is the diversity among thes
 Through observational astronomy, I aim to understand the composition, activity and evolution of comets, and to use these objects to explore the broader processes involved in planetary system formation.
 
 How do I study comets?
-----
+======
 My research primarily involves ground-based observations using optical telescopes, with a combination of spectroscopy and photometry. These complementary techniques allow us to investigate both the chemical composition of cometary atmospheres and the evolution of their gas and dust activity.
 
 Low-resolution spectroscopy
@@ -94,7 +94,7 @@ Polarimetric observations provide valuable insights into the size, shape, compos
 </figure>
 
 Observational facilities and analysis
-----
+======
 
 My observational experience includes various instruments on telescope facilities such as MIRO, HCT, DOT, TRAPPIST and VLT. Below given are the brief details of the instruments on these facilties. I have worked with both low-resolution and high-resolution optical spectroscopy, as well as photometric observations, applying spectral analysis, emission-line measurements and cometary coma models to investigate the physical and chemical properties of these objects. I am profient in using languages or softwares like Python, IRAF, Esoreflex to analys the data and extract scientific results.
 
@@ -158,7 +158,7 @@ The VLT consists of four 8.2 m Unit Telescopes, providing outstanding capabiliti
 - **X-shooter – Wideband Ultraviolet-to-Infrared Single-Target Spectrograph:** A medium-resolution spectrograph covering a broad wavelength range from approximately 300 nm to 2.5 μm in a single observation. Its simultaneous ultraviolet, optical and near-infrared coverage is particularly useful for studying the spectral properties and evolution of comets and other astronomical sources.
 
 Research highlights
-----
+======
 
 Cometary composition and activity: My doctoral research
 ----
@@ -241,7 +241,7 @@ Studying these emissions helps improve our understanding of the processes that t
 </figure>
 
 Looking ahead
-----
+======
 
 Cometary research continues to evolve with the availability of increasingly powerful observational facilities and new opportunities to study objects across a wider range of wavelengths. I am particularly interested in extending optical investigations through high-resolution infrared spectroscopy and space-based observations.
 
