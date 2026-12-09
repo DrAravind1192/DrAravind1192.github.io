@@ -178,7 +178,7 @@ My work on this object involved optical observations to investigate its cometary
 
 <figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
 
-  <img src="/images/borisov.pmg"
+  <img src="/images/borisov.png"
        alt="Low-resolution spectrum"
        style="display: block; width: 100%; height: auto; margin: 0 auto;">
 
