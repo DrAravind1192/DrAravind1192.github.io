@@ -63,16 +63,86 @@ Photometric observations complement spectroscopy by providing information about 
 
 I use established approaches such as the Haser model to estimate molecular production rates from observed emission fluxes. Together, spectroscopic and photometric measurements help build a more complete picture of the gas and dust environment surrounding a comet.
 
-Photometry and activity measurements
+Optical Polarimetric measurements
+----
+Polarimetry is a technique that studies the polarisation of light, which describes the orientation of the light waves' electric field. When sunlight is scattered by dust particles in a comet's coma, it becomes partially polarised. By measuring the degree and orientation of this polarisation at different phase angles, we can investigate the physical properties of cometary dust.
 
-Photometric observations complement spectroscopy by providing information about the brightness and evolution of cometary activity. Measurements of the dust continuum can be used to estimate the dust production proxy Afρ, while observations of molecular emissions can be used to derive gas production rates.
+Polarimetric observations provide valuable insights into the size, shape, composition, porosity and structure of dust particles in the coma. They also help us understand how cometary dust interacts with sunlight and provide clues about the formation and evolution of comets, offering a glimpse into the primitive material of the early Solar System.
 
-I use established approaches such as the Haser model to estimate molecular production rates from observed emission fluxes. Together, spectroscopic and photometric measurements help build a more complete picture of the gas and dust environment surrounding a comet.
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/all_comet_pol.jpg"
+       alt="Polarisation"
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Variation of degree of linear polarisation for all observed comets in wavelengths greater than 6500 angstrom. The data has been taken from Kiselev et al. (2017) and models from Halder & Ganesh (2021) and Aravind et al. (2022).
+  </figcaption>
+
+</figure>
 
 Observational facilities and analysis
 ----
 
-My observational experience includes instruments and facilities such as LISA/EMPOL, HFOSC, HESP and TRAPPIST. I have worked with both low-resolution and high-resolution optical spectroscopy, as well as photometric observations, applying spectral analysis, emission-line measurements and cometary coma models to investigate the physical and chemical properties of these objects.
+My observational experience includes various instruments on telescope facilities such as MIRO, HCT, DOT, TRAPPIST and VLT. Below given are the brief details of the instruments on these facilties. I have worked with both low-resolution and high-resolution optical spectroscopy, as well as photometric observations, applying spectral analysis, emission-line measurements and cometary coma models to investigate the physical and chemical properties of these objects. I am profient in using languages or softwares like Python, IRAF, Esoreflex to analys the data and extract scientific results.
+
+Mount Abu InfraRed Observatory (MIRO) - 1.2 m and 2.5 m telescopes
+----
+Located at Gurushikhar, Mount Abu, Rajasthan, India, the Mount Abu Infrared Observatory is operated by the Physical Research Laboratory (PRL). The observatory is situated at an altitude of approximately 1,680 m above sea level, at coordinates 24°39′17″ N, 72°46′45″ E.
+
+**1.2 m Telescope:** An optical and near-infrared telescope used for spectroscopic and photometric studies of comets and other astronomical objects.
+
+- **LISA – Long slit Intermediate resolution Spectrograph for Astronomy:** A low-resolution spectrograph (R ≈ 1,000) operating in the near-ultraviolet and optical wavelength range of approximately 375–700 nm. It is particularly suited for spectroscopy of faint objects, including comets, novae and supernovae.
+
+**2.5 m Telescope:** A modern Ritchey–Chrétien optical telescope with a wavelength coverage of approximately 370–4,000 nm, designed for detailed observations of faint and transient astronomical sources.
+
+-**FOC – Faint Object Camera:** An optical CCD imager covering approximately 350–900 nm, with a field of view of about 10′ × 10′. It is used for imaging and photometric studies of faint astronomical objects.
+
+Himalayan Chandra Telescope, Hanle (HCT) - 2 m telescope
+----
+The Himalayan Chandra Telescope is a 2.01 m optical–infrared telescope located at the Indian Astronomical Observatory (IAO), Hanle, Ladakh, India. Situated at an altitude of approximately 4,500 m above sea level, it operates remotely from the Centre for Research and Education in Science and Technology (CREST), near Bengaluru.
+
+Coordinates: 32°46′46″ N, 78°57′51″ E.
+
+-**HFOSC – Hanle Faint Object Spectrograph and Camera:** An optical imaging and spectroscopic instrument operating over approximately 350–900 nm. It provides imaging with broad- and narrow-band filters, as well as low- and medium-resolution spectroscopy (R ≈ 150–4,500).
+
+-**HESP – Hanle Echelle Spectrograph:** A fibre-fed, high-resolution optical spectrograph covering approximately 350–1,000 nm. It provides spectral resolving powers of R ≈ 30,000 and 60,000, enabling detailed studies of emission and absorption features in astronomical spectra.
+
+The telescope normally does not provide non-sidereal tracking which is necessary to perform long exposure observations of minor bodies like comets or asteroids. Hence, we make use of the keystone mode where in a trackfile can be fed to the system to force the telescope to follow the object at all point of time.
+The below website can be accessed to generate trackfile for the comet/asteroid of your interest for the respective date of observation
+*https://hcttrackfile.streamlit.app/*
+
+Devasthal Optical Telescope - 3.6 m telescope
+----
+The 3.6 m Devasthal Optical Telescope is operated by the Aryabhatta Research Institute of Observational Sciences (ARIES). It is located at Devasthal, Uttarakhand, India, in the Himalayan region, at an altitude of approximately 2,400–2,500 m above sea level.
+
+Coordinates: approximately 29°22′ N, 79°41′ E.
+
+-**ADFOSC – ARIES-Devasthal Faint Object Spectrograph and Camera:** An optical imaging and low-resolution spectroscopic instrument covering approximately 350–1,050 nm. It supports broad- and narrow-band imaging, as well as slit spectroscopy, making it suitable for studying faint astronomical sources.
+
+-**TANSPEC – TIFR-ARIES Near-Infrared Spectrometer:** A near-infrared imaging and spectroscopic instrument covering approximately 0.55–2.54 μm. It provides medium-resolution spectroscopy (R ≈ 2,750 in cross-dispersed mode) and lower-resolution prism spectroscopy, allowing observations of objects across the optical and near-infrared transition.
+
+TRAnsiting Planets and PlanetesImals Small Telescope (TRAPPIST) - 60 cm twin telescopes
+----
+The TRAnsiting Planets and PlanetesImals Small Telescopes (TRAPPIST) are a pair of robotic 60 cm telescopes operated through a collaboration between the University of Liège and the Geneva Observatory.
+
+**TRAPPIST-South** is located at the ESO La Silla Observatory in Chile, at an altitude of approximately 2,375 m above sea level, with coordinates 29°15′17″ S, 70°44′22″ W.
+
+**TRAPPIST-North** is located at the Oukaïmeden Observatory in Morocco, at an altitude of approximately 2,751 m above sea level, with coordinates 31°12′22″ N, 7°51′29″ W.
+
+Both telescopes are equipped with CCD cameras and are extensively used for photometric monitoring of comets, asteroids and exoplanets.
+
+- **CCD Photometry with Broad- and Narrow-band Filters:** Broad-band filters are used to measure the overall brightness and photometric evolution of comets, while narrow-band filters isolate specific molecular and dust emission features in the coma. These observations help determine cometary activity, gas production rates and dust properties.
+
+Very Large Telescope (VLT) - 8 m telescope
+----
+The Very Large Telescope is operated by the European Southern Observatory (ESO) at Cerro Paranal, in the Atacama Desert of northern Chile. The observatory is located at an altitude of approximately 2,635 m above sea level, at coordinates 24°37′38″ S, 70°24′17″ W (approximately; coordinates vary slightly between Unit Telescopes).
+
+The VLT consists of four 8.2 m Unit Telescopes, providing outstanding capabilities for optical and near-infrared observations.
+
+- **UVES – UV-Visual Echelle Spectrograph:** A high-resolution, cross-dispersed echelle spectrograph operating in the optical wavelength range of approximately 300–1,100 nm. It provides detailed spectral information, making it suitable for studying the chemical composition, physical conditions and kinematics of astronomical objects.
+
+- **X-shooter – Wideband Ultraviolet-to-Infrared Single-Target Spectrograph:** A medium-resolution spectrograph covering a broad wavelength range from approximately 300 nm to 2.5 μm in a single observation. Its simultaneous ultraviolet, optical and near-infrared coverage is particularly useful for studying the spectral properties and evolution of comets and other astronomical sources.
 
 Research highlights
 ----
