@@ -5,14 +5,19 @@ var addressPoints = [
     72.5800568
   ],
   [
+    "Tracing Comet Evolution: Insights from Multi-Site Observations of Comet C/2020 F3 (NEOWISE) and C/2022 E3 (ZTF)<br />4th BINA Conference, University of Calicut; Calicut, India",
+    11.2459092,
+    75.7803858
+  ],
+  [
     "Peculiar long-period comet C/2019 L3 observed from Indian and Belgian facilities<br />41st Meeting of the Astronomical Society of India, IIT Indore; Indore, India",
     22.7203616,
     75.8681996
   ],
   [
     "Optical High-resolution Spectroscopic Monitoring of the Interstellar Comet 3I/ATLAS Across Perihelion with the VLT<br />15th Asteroids Comets Meteors Meeting; Poznan, Poland",
-    52.4082663,
-    16.9335199
+    52.4006632,
+    16.9197326
   ],
   [
     "Unveiling Cometary Composition: Importance of Spectroscopic Follow-up in the Era of Large Discovery Surveys<br />32nd IAU General Assembly; Cape Town, South Africa",
