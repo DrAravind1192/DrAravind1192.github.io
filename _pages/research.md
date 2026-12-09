@@ -13,6 +13,18 @@ My interest in comets stems from their ability to connect observations of object
 
 An especially fascinating aspect of cometary science is the diversity among these objects. Comets originating from different regions of the Solar System can exhibit markedly different compositions and activity patterns. The discovery of interstellar visitors has extended this field even further, providing an opportunity to investigate material formed around other stars and compare it with the building blocks of our own planetary system.
 
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/minor_bodies.png"
+       alt="Comets"
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Minor body population in the Solar System. Plotted using data from the Minor Planet Centre 2022 [Credits: Aravind K., PhD Thesis (2022)]
+  </figcaption>
+</figure>
+
+
 Through observational astronomy, I aim to understand the composition, activity and evolution of comets, and to use these objects to explore the broader processes involved in planetary system formation.
 
 How do I study comets?
