@@ -153,7 +153,7 @@ Cometary composition and activity: My doctoral research
 
 My doctoral research focused on the optical spectroscopic and photometric investigation of 22 comets, exploring the diversity of their gas and dust activity and their chemical composition.
 
-Through observations obtained using different telescopes and instruments, I investigated molecular emissions in cometary comae, derived gas production rates and examined the behaviour of different species as a function of heliocentric distance. I also studied dust activity using Afρ measurements and investigated molecular properties, including the ortho-to-para ratio of NH₂.
+Through observations obtained using different telescopes and instruments, I investigated molecular emissions in cometary comae, derived gas production rates and examined the behaviour of different species as a function of heliocentric distance. I also studied dust activity using Afρ measurements and investigated molecular properties, including the ortho-to-para ratio of NH₂. I also measured the optical polarisation of various comets in an effort to understand the properties of the dust present in these bodies.
 
 This work provided an opportunity to study a diverse sample of comets and understand how their observed properties reflect differences in composition, activity and evolutionary history. It also established the observational and analytical foundation for my subsequent research on individual comets and more unusual objects.
 
@@ -163,6 +163,18 @@ This work provided an opportunity to study a diverse sample of comets and unders
 The discovery of 2I/Borisov opened an extraordinary opportunity to study a comet originating beyond our Solar System. Unlike the comets that formed around the Sun, Borisov provided a rare chance to investigate the composition and activity of material formed in another planetary system.
 
 My work on this object involved optical observations to investigate its cometary emissions and physical properties. Studying an interstellar comet allows us to place the composition of Solar System comets in a wider context and explore whether the processes governing cometary activity are shared across different planetary systems.
+
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/borisov.pmg"
+       alt="Low-resolution spectrum"
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Low-resolution spectrum of comet 2I/Borisov with clear detection of emissions. [Credits: Aravind K. et al 2021].
+  </figcaption>
+
+</figure>
 
 3I/ATLAS: Exploring the composition of another interstellar visitor
 ----
@@ -191,6 +203,30 @@ The bright comet C/2020 F3 (NEOWISE) provided an excellent opportunity to invest
 Ionic emission features offer important clues about the interaction between cometary material and the surrounding solar environment. Their formation is linked to processes such as photoionisation and subsequent excitation, making them useful tracers of the physical conditions in the coma and the interaction between a comet and the solar radiation field.
 
 Studying these emissions helps improve our understanding of the processes that transform neutral cometary material into ions and shape the observed structure of cometary comae and tails.
+
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/F3_centre_ions.jpg"
+       alt="High-resolution spectrum"
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Long slit spectra of 20F3 observed on 2020 June 24,extracted at photocentre (top panel) and at the extreme regions of the slits in the tailward and anti-tailward directions (bottom panel). The arrows depict the regions of dissimilarity for spectra extracted from extreme regions of the slit [Credits: Aravind K. et al 2021].
+  </figcaption>
+
+</figure>
+
+<figure style="display: block; width: 75%; max-width: 650px; margin: 25px auto; text-align: center;">
+
+  <img src="/images/F3_ions.jpg"
+       alt="High-resolution spectrum"
+       style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+  <figcaption style="display: block; width: 100%; text-align: center; margin-top: 8px;">
+    Spectrum of 20F3 extracted from the tailward direction, 1×105 km away from the photocentre (a) depicting the detection of ionic emissions and few unidentified emissions; (b) overplotted with the modeled spectrum of CO+ (Rousselot et al. 2024) convolved with the instrument profile and (c) overplotted with the laboratory spectra of H2O+ (Lew 1976) convolved with the instrument profile. [Credits: Aravind K. et al 2021].
+  </figcaption>
+
+</figure>
 
 Looking ahead
 ----
