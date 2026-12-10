@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "Who Am I?"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -17,6 +17,8 @@ troscopy, long-term monitoring campaigns, telescope proposal preparation, and qu
 cometary gas and dust. My long-term goal is to establish an independent research programme connect-
 ing Solar System comets and interstellar objects through coordinated multi-wavelength observations and
 compositional modelling.
+
+[<i class="fas fa-file-pdf"></i> Download CV (PDF)](/files/Aravind_CV.pdf){: .btn .btn--primary}
 
 Education
 ======
